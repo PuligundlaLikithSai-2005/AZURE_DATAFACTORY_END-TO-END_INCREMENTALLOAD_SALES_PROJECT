@@ -129,6 +129,8 @@ The project follows an end-to-end data integration workflow:
 ## Project Structure
 
 ```text
+The following is the actual folder and file structure maintained in this GitHub repository.
+
 AZURE_DATAFACTORY_ENDTOEND_INCREMENTALLOAD_SALES_PROJECT/
 │
 ├── DATA_FLOW/
@@ -235,7 +237,7 @@ It highlights the ability to develop reusable ETL pipelines, implement increment
 
 ## Author
 
-**P Likith Sai**
+#**P Likith Sai**
 
 Aspiring Data Engineer | 2026 Graduate
 
