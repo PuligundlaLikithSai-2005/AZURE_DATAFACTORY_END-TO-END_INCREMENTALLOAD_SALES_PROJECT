@@ -1,4 +1,4 @@
-# AZURE_DATAFACTORY_ENDTOEND_INCREMENTALLOAD_SALES_PROJECT
+# Azure Data Factory – End-to-End ETL & Incremental Data Pipeline
 
 ![Azure Data Factory](logo.png)
 
