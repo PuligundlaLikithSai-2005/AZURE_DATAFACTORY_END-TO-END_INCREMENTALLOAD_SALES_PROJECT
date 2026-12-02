@@ -239,7 +239,7 @@ It highlights the ability to develop reusable ETL pipelines, implement increment
 
 # **P Likith Sai**
 
-Aspiring Data Engineer | 2026 Graduate
+Data Engineer | Graduate
 
 **Technical Skills:** Python | SQL | PySpark | Databricks | Azure Data Factory | ADLS Gen2 | Azure Fabric | Apache Spark | Data Modeling | ETL/ELT Pipelines |  Azure Synapse |
 
