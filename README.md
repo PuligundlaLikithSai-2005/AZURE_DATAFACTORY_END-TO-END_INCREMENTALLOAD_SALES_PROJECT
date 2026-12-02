@@ -237,7 +237,7 @@ It highlights the ability to develop reusable ETL pipelines, implement increment
 
 ## Author
 
-#**P Likith Sai**
+# **P Likith Sai**
 
 Aspiring Data Engineer | 2026 Graduate
 
