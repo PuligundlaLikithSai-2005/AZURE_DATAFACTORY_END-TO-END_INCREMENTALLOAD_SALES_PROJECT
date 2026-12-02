@@ -241,7 +241,7 @@ It highlights the ability to develop reusable ETL pipelines, implement increment
 
 Aspiring Data Engineer | 2026 Graduate
 
-**Technical Skills:** Python | SQL | PySpark | Azure Data Factory | ADLS Gen2 | Azure Databricks | Apache Spark
+**Technical Skills:** Python | SQL | PySpark | Databricks | Azure Data Factory | ADLS Gen2 | Azure Fabric | Apache Spark | Data Modeling | ETL/ELT Pipelines |  Azure Synapse |
 
 ---
 
